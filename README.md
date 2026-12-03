@@ -4,6 +4,11 @@
 
 ---
 
+## **Demo**
+[FitLog demo.webm](https://github.com/user-attachments/assets/31928594-d010-4fa3-8366-58ef1667a5ac)
+
+---
+
 ## **Features**
 FitLog helps users stay consistent in their fitness journey through these key features:
 
